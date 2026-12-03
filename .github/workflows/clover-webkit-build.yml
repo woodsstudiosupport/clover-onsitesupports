@@ -1,0 +1,39 @@
+name: Clover WebKit build
+on:
+  push:
+    branches: [clover-webkit/woods-studio-e3]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      KW_LOCAL: "0"
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm -C web typecheck
+      - run: pnpm -C web build
+      - name: Verify actual web output
+        run: |
+          test -s web/.output/public/index.html
+          du -sh web/.output/public
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clover-webkit-edgeone
+          path: web/.output/public/
+          include-hidden-files: true
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clover-webkit-full-server
+          path: web/.output/
+          include-hidden-files: true
+          if-no-files-found: error
