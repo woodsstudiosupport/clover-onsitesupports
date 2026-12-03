@@ -140,7 +140,8 @@ export function parsePrefs(raw: string | null): Prefs {
 	let v: Partial<Record<keyof Prefs, unknown>>;
 	try { v = JSON.parse(raw ?? "{}") ?? {}; } catch { return { ...DEFAULT_PREFS }; }
 	const w = v.wallpaper as { kind?: unknown; id?: unknown; photo?: unknown } | undefined;
-	let wallpaper: Wallpaper = { kind: "random" };
+	let wallpaper: Wallpaper = { kind: "default" };
+	if (w?.kind === "random") wallpaper = { kind: "random" };
 	if (w?.kind === "default") wallpaper = { kind: "default" };
 	else if (w?.kind === "preset" && PRESETS.some((p) => p.id === w.id)) wallpaper = { kind: "preset", id: w.id as string };
 	else if (w?.kind === "photo") { const photo = parsePhoto(w.photo); if (photo) wallpaper = { kind: "photo", photo }; }

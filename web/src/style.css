@@ -1053,3 +1053,23 @@ button.kc-shift:hover { background: --alpha(var(--color-ink) / 20%); }
 :root[data-desktop="clover"] .wp-default {
 	background: radial-gradient(85% 72% at 18% 12%, #241b42 0%, transparent 70%), radial-gradient(90% 65% at 85% 90%, #14233b 0%, transparent 65%), linear-gradient(150deg, #101019 0%, #07080e 65%, #030407 100%);
 }
+
+/* Clover E3 onboarding and workspace polish */
+.clover-welcome { position:fixed; inset:0; margin:auto; width:min(560px,calc(100% - 32px)); max-height:calc(100dvh - 32px); overflow:auto; border:1px solid #55476d; border-radius:28px; background:#141020; color:#f4efff; box-shadow:0 30px 100px #0009; padding:0; }
+.clover-welcome::backdrop { background:#07050caa; backdrop-filter:blur(12px); }
+.clover-welcome-inner { padding:clamp(20px,5vw,40px); display:grid; gap:18px; }
+.clover-welcome header { display:flex; align-items:center; gap:12px; color:#c1b2e3; font-size:13px; }
+.clover-welcome h1 { font-size:clamp(24px,5vw,36px); font-weight:650; letter-spacing:-.035em; }
+.clover-welcome p { color:#c9bfdc; line-height:1.6; }
+.clover-progress { display:flex; gap:6px; }
+.clover-progress span { height:4px; flex:1; background:#3c324d; border-radius:4px; }
+.clover-progress span[data-active="true"] { background:#b6a0ff; }
+.clover-services { display:grid; gap:8px; }
+.clover-services a { display:grid; gap:4px; padding:12px; border:1px solid #4a3c61; border-radius:14px; text-decoration:none; }
+.clover-services small { color:#c9bfdc; }
+.clover-welcome footer { display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-end; }
+.clover-welcome button { padding:10px 16px; border-radius:12px; border:1px solid #514363; }
+.clover-welcome .clover-primary { background:#b6a0ff; color:#1c1230; font-weight:650; }
+:root[data-desktop="clover"] .dock-pill { border-radius:22px; box-shadow:0 8px 32px #0005; }
+:root[data-desktop="clover"] .dock-face { border-radius:12px; }
+:root[data-desktop="clover"] .popover { border-radius:18px; }
