@@ -16,7 +16,7 @@ import type { ThemeInfo, ThemeModule, ThemeParts } from "./types.ts";
 export type { ThemeInfo, ThemeModule, ThemeParts, WindowTitleProps } from "./types.ts";
 
 /** The page's own theme: no module, every part the page's. */
-export const OWN_THEME = "clover";
+export const OWN_THEME = "unkernel";
 /**
  * The theme of a profile that chose none, by the device (index.html's script
  * decides the same, for the first paint): iOS on an iPhone or iPad (an iPad

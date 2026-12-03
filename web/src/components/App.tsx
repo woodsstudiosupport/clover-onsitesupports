@@ -20,8 +20,6 @@ import { ui$, useStore } from "../store.ts";
 import { terminalHasFocus } from "../termtabs.ts";
 import { useTheme } from "../themes/index.ts";
 import { useWm } from "../wm.ts";
-import { CloverShell } from "./CloverShell.tsx";
-import { CloverWelcome } from "./CloverWelcome.tsx";
 import { Dock } from "./Dock.tsx";
 import { Display } from "./Display.tsx";
 import { Keys } from "./Keys.tsx";
@@ -83,8 +81,6 @@ export function App() {
 			<PasteDialog />
 			<Confirm />
 			<Toast />
-			<CloverShell />
-			<CloverWelcome />
 		</>
 	);
 }
