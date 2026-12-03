@@ -21,19 +21,23 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm -C web typecheck
       - run: pnpm -C web build
+      - name: Package full server
+        uses: actions/upload-artifact@v4
+        with:
+          name: clover-webkit-full-server
+          path: web/.output/
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Build static EdgeOne site
+        run: CLOVER_STATIC=1 pnpm -C web build
       - name: Verify actual web output
         run: |
+          find web/.output -maxdepth 3 -type f | head -80
           test -s web/.output/public/index.html
           du -sh web/.output/public
       - uses: actions/upload-artifact@v4
         with:
           name: clover-webkit-edgeone
           path: web/.output/public/
-          include-hidden-files: true
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: clover-webkit-full-server
-          path: web/.output/
           include-hidden-files: true
           if-no-files-found: error
