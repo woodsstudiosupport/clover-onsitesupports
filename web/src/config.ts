@@ -254,7 +254,7 @@ export const DEFAULT_ROUTES: Readonly<Record<string, string>> = Object.freeze({
 });
 
 /** The project's source, linked from About and the boot notes. */
-export const REPO = "https://github.com/pithings/unkernel";
+export const REPO = "https://github.com/woodsstudiosupport/clover-onsitesupports";
 
 /** The data disk's default size in GiB (the template's), also the smallest. */
 export const DATA_SIZE_DEFAULT = 4;
@@ -480,7 +480,7 @@ export interface TailscaleSettings {
 /** Tailscale's coordination server, the SDK's default (the login server field's placeholder). */
 export const TAILSCALE_DEFAULT_SERVER = "https://controlplane.tailscale.com";
 /** The SDK's default host name for the node. */
-export const TAILSCALE_DEFAULT_HOST = "unkernel";
+export const TAILSCALE_DEFAULT_HOST = "clover-webkit";
 
 /** The login server a ?tsserver= value names, as the page compares and keys them: its origin ("" is Tailscale's). */
 export function tailscaleServerOrigin(server: string): string {

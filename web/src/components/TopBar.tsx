@@ -312,7 +312,7 @@ export function TopBar() {
 							<span className="truncate font-semibold">{app.name}</span>
 							{app.detail && <span className="tb-detail truncate">{app.detail}</span>}
 						</BarMenu>
-					) : <span className="tb-app tb-btn pointer-events-none font-semibold"><Mark size={16} /><span className="truncate">Desktop</span></span>}
+					) : <span className="tb-app tb-btn pointer-events-none font-semibold"><Mark size={16} /><span className="truncate">Clover WebKit</span></span>}
 				</BootSlot>
 			</nav>
 			<div role="group" aria-label="Status" className="tb-right"

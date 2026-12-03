@@ -16,20 +16,16 @@ import type { ThemeInfo, ThemeModule, ThemeParts } from "./types.ts";
 export type { ThemeInfo, ThemeModule, ThemeParts, WindowTitleProps } from "./types.ts";
 
 /** The page's own theme: no module, every part the page's. */
-export const OWN_THEME = "unkernel";
+export const OWN_THEME = "clover";
 /**
  * The theme of a profile that chose none, by the device (index.html's script
  * decides the same, for the first paint): iOS on an iPhone or iPad (an iPad
  * says Macintosh, with touch points), Android on an Android device, else KDE.
  */
-export const DEFAULT_THEME = ((): string => {
-	const ua = navigator.userAgent;
-	if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return "ios";
-	return /Android/.test(ua) ? "android" : "kde";
-})();
+export const DEFAULT_THEME = OWN_THEME;
 
 export const THEMES: ThemeInfo[] = [
-	{ id: OWN_THEME, name: "unkernel", load: async () => ({ theme: {} }) },
+	{ id: OWN_THEME, name: "Clover E3", load: async () => ({ theme: {} }) },
 	{ id: "gnome", name: "GNOME", load: () => import("./gnome/index.tsx") },
 	{ id: "kde", name: "KDE Plasma", load: () => import("./kde/index.tsx") },
 	{ id: "ios", name: "iOS", load: () => import("./ios/index.tsx") },

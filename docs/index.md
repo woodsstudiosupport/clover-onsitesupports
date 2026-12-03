@@ -2,11 +2,11 @@
 icon: ph:info-duotone
 ---
 
-# Introduction
+# Clover WebKit — Introduction
 
-> A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
+> Woods Studio Clover WebKit: an E3-branded Linux-powered WebAssembly workspace, based on unkernel.
 
-unkernel is Linux 7.x built as a single wasm module with a real MMU. The kernel (syscalls, scheduler, memory management, ext4, TCP/IP) is compiled code, not emulated, so programs get Linux's own behavior down to the edge cases. Only user programs are emulated: unmodified aarch64 (arm64) Linux binaries, so Alpine and Debian packages run as they are.
+Clover WebKit is based on unkernel, a Linux 7.x project built as a single wasm module with a real MMU. The kernel (syscalls, scheduler, memory management, ext4, TCP/IP) is compiled code, not emulated, so programs get Linux's own behavior down to the edge cases. Only user programs are emulated: unmodified aarch64 (arm64) Linux binaries, so Alpine and Debian packages run as they are.
 
 Open a page and you have a Linux machine with a shell, a package manager, a persistent disk, internet access, and a screen with sound. It runs entirely on your device, with nothing to install and no server, and every layer is open source.
 

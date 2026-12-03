@@ -33,7 +33,7 @@
 	--color-warn: #f5a524;
 	--color-err: #ff6166;
 	--color-off: #8f8f8f;
-	--color-accent: #52a8ff;
+	--color-accent: #9b87ff;
 	--color-ink: #fff;
 }
 
@@ -156,7 +156,7 @@
 	--color-warn: #a35200;
 	--color-err: #c4161c;
 	--color-off: #737373;
-	--color-accent: #0068d6;
+	--color-accent: #6952ca;
 	--color-ink: #000;
 	--tb-shadow: 0 1px 1px rgb(255 255 255 / 40%);
 	--tb-solid: rgb(250 250 250 / 92%);
@@ -374,7 +374,7 @@
 .wallpaper { position: absolute; inset: 0; z-index: var(--z-wallpaper); overflow: hidden; pointer-events: none; contain: strict; }
 .wallpaper > * { position: absolute; inset: 0; width: 100%; height: 100%; }
 .wallpaper > img { object-fit: cover; user-select: none; -webkit-user-select: none; }
-.wallpaper > .wp-default { background: radial-gradient(130% 90% at 50% -10%, #171717 0%, #070707 55%, #000 100%); }
+.wallpaper > .wp-default { background: radial-gradient(85% 72% at 18% 12%, #241b42 0%, transparent 70%), radial-gradient(90% 65% at 85% 90%, #14233b 0%, transparent 65%), linear-gradient(150deg, #101019 0%, #07080e 65%, #030407 100%); }
 .wallpaper > .wp-in { animation: wp-in .45s ease-out both; }
 .wallpaper > .wp-dim { transition: background-color .2s; }
 @keyframes wp-in { from { opacity: 0; } }
@@ -1033,3 +1033,23 @@ button.kc-shift:hover { background: --alpha(var(--color-ink) / 20%); }
 
 /* ---- reduced motion ------------------------------------------------------ */
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after, ::backdrop { animation: none !important; transition: none !important; } }
+
+/* Woods Studio Clover E3 visual layer: shared with the built-in Clover desktop. */
+:root[data-desktop="clover"] {
+	--color-accent: #9b87ff;
+	--wm-border-focus: #5c4b9b;
+	--wm-title-bg-focus: #171427;
+	--glass-bg: rgb(17 15 29 / 83%);
+	--popover-bg: rgb(17 15 29 / 88%);
+	--dock-face-bg: rgb(35 29 61 / 42%);
+}
+:root[data-desktop="clover"][data-theme="light"] {
+	--color-accent: #6952ca;
+	--wm-title-bg-focus: #efebfa;
+	--glass-bg: rgb(249 246 255 / 82%);
+	--popover-bg: rgb(249 246 255 / 92%);
+	--dock-face-bg: rgb(223 215 246 / 44%);
+}
+:root[data-desktop="clover"] .wp-default {
+	background: radial-gradient(85% 72% at 18% 12%, #241b42 0%, transparent 70%), radial-gradient(90% 65% at 85% 90%, #14233b 0%, transparent 65%), linear-gradient(150deg, #101019 0%, #07080e 65%, #030407 100%);
+}
