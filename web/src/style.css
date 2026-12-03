@@ -1073,3 +1073,17 @@ button.kc-shift:hover { background: --alpha(var(--color-ink) / 20%); }
 :root[data-desktop="clover"] .dock-pill { border-radius:22px; box-shadow:0 8px 32px #0005; }
 :root[data-desktop="clover"] .dock-face { border-radius:12px; }
 :root[data-desktop="clover"] .popover { border-radius:18px; }
+
+/* Obsidian-inspired Clover tools */
+.clover-tools { position:fixed; right:12px; bottom:84px; z-index:12; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px; max-width:calc(100vw - 24px); }
+.clover-tools button { display:flex; align-items:center; gap:7px; padding:8px 12px; border:1px solid #ffffff30; border-radius:15px; background:#171224e8; color:#f4efff; backdrop-filter:blur(14px); font-size:12px; }
+.clover-tools .clover-live { flex-direction:column; max-width:220px; align-items:stretch; }
+.clover-live span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.clover-live progress { width:100%; accent-color:#b6a0ff; }
+.clover-panel .clover-close { margin-left:auto; }
+.clover-panel input:not([type=checkbox]),.clover-panel textarea { width:100%; border:1px solid #514363; background:#21192f; border-radius:12px; padding:12px; color:inherit; }
+.clover-panel .clover-services button { display:grid; text-align:left; gap:4px; }
+.clover-panel pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:240px; overflow:auto; }
+.clover-reduce-motion .clover-tools *, .clover-reduce-motion .clover-welcome * { animation:none!important; transition:none!important; }
+.kb .clover-tools { display:none; }
+@media(max-width:600px){.clover-tools{bottom:72px;right:8px}.clover-tools .clover-live{max-width:160px}}

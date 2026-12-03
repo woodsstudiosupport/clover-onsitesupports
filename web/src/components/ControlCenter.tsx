@@ -210,6 +210,7 @@ export function ControlCenter(props: PopoverProps) {
 		{ ...openItem(SYSTEM, () => openSection("status"))!, id: "tb-cc-system" },
 		{ id: "tb-cc-log", label: "Kernel log", icon: <LogIcon />, keys: menuKeys("log"), run: () => openSection("log") },
 		{ id: "tb-cc-keys", label: "Keyboard shortcuts", icon: <span className="font-mono text-[10px]">{PREFIX_SHORT}</span>, keys: menuKeys("keys"), run: () => openSection("keys") },
+		{ id: "tb-cc-index", label: "Index search", run: () => window.dispatchEvent(new Event("clover:index")) },
 		{ id: "tb-cc-welcome", label: "Clover welcome & services", run: () => window.dispatchEvent(new Event("clover:welcome")) },
 		{ id: "tb-cc-about", label: "About Clover WebKit", icon: <Triangle />, keys: menuKeys("about"), run: openAbout },
 	];
