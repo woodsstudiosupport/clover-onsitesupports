@@ -1,0 +1,9 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Copyright (C) 2026 Woods Studio -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Clover WebKit">
+ <defs><linearGradient id="clover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bba8ff"/><stop offset="1" stop-color="#67e3cf"/></linearGradient></defs>
+ <rect x="3" y="3" width="122" height="122" rx="30" fill="#120f23" stroke="#6955a6" stroke-width="4"/>
+ <circle cx="64" cy="64" r="39" fill="none" stroke="url(#clover)" stroke-width="6" opacity=".8"/>
+ <path d="M84 43a30 30 0 1 0 0 42" fill="none" stroke="#f2edff" stroke-width="12" stroke-linecap="round"/>
+ <circle cx="96" cy="64" r="7" fill="#75e5cb"/>
+</svg>

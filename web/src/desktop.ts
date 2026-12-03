@@ -122,7 +122,7 @@ export const PHOTOS: Photo[] = [
 	{ id: "16", author: "Paul Jarvis", w: 2500, h: 1667, src: "gkT4FfgHO5o" },
 ];
 
-export const DEFAULT_PREFS: Prefs = { wallpaper: { kind: "random" }, dim: DIM_DEFAULT, blur: false, last: null };
+export const DEFAULT_PREFS: Prefs = { wallpaper: { kind: "default" }, dim: DIM_DEFAULT, blur: false, last: null };
 
 const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
 const isStr = (v: unknown): v is string => typeof v === "string" && v.length > 0 && v.length < 200;

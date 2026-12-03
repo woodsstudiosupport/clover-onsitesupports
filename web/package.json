@@ -1,7 +1,7 @@
 {
-  "name": "unkernel-web",
+  "name": "clover-webkit-web",
   "private": true,
-  "description": "The unkernel browser page: React, Tailwind, Vite + Nitro on the SDK (js/) from source",
+  "description": "Clover WebKit E3 browser workspace by Woods Studio, based on unkernel",
   "license": "MIT",
   "type": "module",
   "scripts": {

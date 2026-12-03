@@ -1,8 +1,8 @@
 {
 	"id": "/",
-	"name": "unkernel",
-	"short_name": "unkernel",
-	"description": "A real Linux kernel, compiled to WebAssembly, running Alpine Linux in the browser.",
+	"name": "Clover WebKit | Woods Studio",
+	"short_name": "Clover WebKit",
+	"description": "Clover WebKit by Woods Studio: Linux-powered WebAssembly workspace.",
 	"start_url": "/",
 	"scope": "/",
 	"display": "standalone",

@@ -13,9 +13,10 @@ import type { AppIcon, AppMeta } from "../apps/types.ts";
 export function Mark({ size = 20, className }: { size?: number; className?: string }) {
 	return (
 		<svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" className={className}>
-			<rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="#000" stroke="#333" />
-			<path d="M9 11l5.5 5L9 21" stroke="#ededed" strokeWidth="2.4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-			<path d="M16.5 21.5H23" stroke="#ededed" strokeWidth="2.4" strokeLinecap="round" />
+			<rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#120e22" stroke="#6753a0" />
+			<path d="M16 5.5c6.2 0 10.5 4.3 10.5 10.5S22.2 26.5 16 26.5 5.5 22.2 5.5 16 9.8 5.5 16 5.5Z" stroke="#b6a3ff" fill="none" strokeWidth="1.5" />
+			<path d="M21.5 10.5c-1.4-1.4-3.2-2-5.5-2-4.4 0-7.5 3.1-7.5 7.5s3.1 7.5 7.5 7.5c2.3 0 4.1-.6 5.5-2" stroke="#f7f2ff" strokeWidth="3" fill="none" strokeLinecap="round" />
+			<circle cx="23" cy="16" r="2" fill="#8ff0d3" />
 		</svg>
 	);
 }

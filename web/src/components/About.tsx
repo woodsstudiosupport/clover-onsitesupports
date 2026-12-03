@@ -10,7 +10,6 @@ import type { ReactNode } from "react";
 import { openSection } from "../sysapps.ts";
 import { REPO } from "../config.ts";
 import { useStore } from "../store.ts";
-import { Triangle } from "./icons.tsx";
 
 const B = __KW_BUILD__;
 
@@ -40,9 +39,9 @@ export function AboutInfo() {
 	const distro = useStore((s) => s.distro);
 	return (
 		<div id="about" className="leading-relaxed select-text">
-			<p className="text-muted"><b className="font-semibold text-fg">unkernel</b>: Linux compiled to WebAssembly, running unmodified aarch64 user space in your browser tab.</p>
+			<p className="text-muted"><b className="font-semibold text-fg">Clover WebKit</b> by Woods Studio: an E3-branded WebAssembly Linux workspace running unmodified aarch64 user space in your browser tab.</p>
 			<dl className="mt-4 grid grid-cols-[8ch_1fr] gap-x-4 gap-y-1 tabular-nums">
-				<Row k="source"><A href={REPO}>github.com/pithings/unkernel</A></Row>
+				<Row k="source"><A href={REPO}>Woods Studio / Clover WebKit</A></Row>
 				<Row k="kernel">Linux {B.linux || "?"}{B.kernel && <span className="text-faint">, {B.kernel === "local" ? "local build" : <A href={`${REPO}/releases/tag/${B.kernel}`}>{B.kernel}</A>}</span>}</Row>
 				<Row k="distro">{distro ? <>{distro.image || distro.name}<span className="text-faint">, {distro.url}</span></> : "none (base shell)"}</Row>
 				<Row k="commit">{commit ? <A href={`${REPO}/commit/${B.commit}`}>{commit}</A> : "dev"}{B.date && <span className="text-faint">, {day(B.date)}</span>}</Row>
@@ -54,9 +53,8 @@ export function AboutInfo() {
 				<A href="https://wterm.dev/">wterm</A>, <A href="https://alpinelinux.org/">Alpine</A> and <A href="https://www.debian.org/">Debian</A>.
 			</p>
 			<p className="mt-5 border-t border-line pt-3 text-[12px] text-muted">
-				Made with <span className="text-fg" aria-label="love">♥</span> by <A href="https://x.com/_pi0_">Pooya Parsa</A> (<A href="https://github.com/pi0">pi0</A>){" "}
-				<span className="text-faint">· <A href={`${REPO}#-credits`}>full credits</A> · <A href="/licenses.md">licenses</A></span><br />
-				sponsored by <A href="https://vercel.com/open-source-program"><span className="inline-flex items-center gap-1"><Triangle size={10} />Vercel</span></A>
+				Clover WebKit distribution by <A href="https://www.woodsstudio.dev/">Woods Studio</A>. Based on the open-source <A href="https://github.com/pithings/unkernel">unkernel</A> project by Pooya Parsa and contributors.{" "}
+				<span className="text-faint">· <A href="/licenses.md">Open-source and third-party licences</A></span>
 			</p>
 		</div>
 	);
