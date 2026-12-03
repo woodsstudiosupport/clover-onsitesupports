@@ -50,8 +50,8 @@ export const SECTION_APP: Record<Tab, AppId> = {
 	status: "system", env: "system", log: "system", errors: "system",
 };
 /** The two apps' descriptors (their windows' wm.ts meta, and their launcher entries': apps/system/). */
-export const SETTINGS: AppMeta = { id: "settings", title: "Settings", glyph: SysIcon, cmd: "settings" };
-export const SYSTEM: AppMeta = { id: "system", title: "System", glyph: ActivityIcon, cmd: "system" };
+export const SETTINGS: AppMeta = { id: "settings", title: "Clover Settings", glyph: SysIcon, cmd: "settings" };
+export const SYSTEM: AppMeta = { id: "system", title: "Clover System", glyph: ActivityIcon, cmd: "system" };
 const META: Record<AppId, AppMeta> = { settings: SETTINGS, system: SYSTEM };
 /** Old names of sections: the dialog's Guest tab had the data disk. */
 const ALIAS: Partial<Record<Tab, Tab>> = { guest: "storage" };

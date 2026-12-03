@@ -51,7 +51,7 @@ import { openSection, openSettings, SETTINGS, SYSTEM } from "../sysapps.ts";
 import { openItem } from "../winmenu.tsx";
 import { isVisible, useWm } from "../wm.ts";
 import { openAbout } from "./About.tsx";
-import { DisplayIcon, FullscreenIcon, LayersIcon, LogIcon, PauseIcon, PlayIcon, RebootIcon, ShuffleIcon, Triangle } from "./icons.tsx";
+import { DisplayIcon, FullscreenIcon, LayersIcon, LogIcon, PauseIcon, PlayIcon, RebootIcon, ShuffleIcon, Mark } from "./icons.tsx";
 import { menuKeys } from "./KeyHint.tsx";
 import type { MenuEntry, MenuItem } from "./Menu.tsx";
 
@@ -210,7 +210,7 @@ export function ControlCenter(props: PopoverProps) {
 		{ ...openItem(SYSTEM, () => openSection("status"))!, id: "tb-cc-system" },
 		{ id: "tb-cc-log", label: "Kernel log", icon: <LogIcon />, keys: menuKeys("log"), run: () => openSection("log") },
 		{ id: "tb-cc-keys", label: "Keyboard shortcuts", icon: <span className="font-mono text-[10px]">{PREFIX_SHORT}</span>, keys: menuKeys("keys"), run: () => openSection("keys") },
-		{ id: "tb-cc-about", label: "About Clover WebKit", icon: <Triangle />, keys: menuKeys("about"), run: openAbout },
+		{ id: "tb-cc-about", label: "About Clover WebKit", icon: <Mark size={13} />, keys: menuKeys("about"), run: openAbout },
 	];
 	const changed = ui.optionsChanged();
 	const power: MenuEntry[] = [
@@ -221,7 +221,7 @@ export function ControlCenter(props: PopoverProps) {
 	];
 
 	return (
-		<BarPopover id="tb-cc" label="Control Center" width={CC_W} {...props}>
+		<BarPopover id="tb-cc" label="Clover Control Centre" width={CC_W} {...props}>
 			{(pick) => (
 				<>
 					<div className="flex min-w-0 items-center gap-2 px-3 pt-2 pb-2.5">

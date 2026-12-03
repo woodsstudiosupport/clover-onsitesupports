@@ -1,0 +1,2 @@
+# Clover WebKit identity
+Product: Clover WebKit. Publisher: Woods Studio. Experience: E3.HTML. The Linux guest and upstream kernel, ABI, storage keys, package repositories and runtime assets are retained. Guest OS reports its actual distribution. Credits and licenses remain accessible in About. SVG PWA branding replaces upstream manifest icon references; raster iOS artwork and further UI audit remain pending. No experimental overlays enabled.

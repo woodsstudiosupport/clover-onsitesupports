@@ -18,12 +18,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Woods Studio | Clover WebKit">
 <meta property="og:title" content="Clover WebKit by Woods Studio">
-<meta property="og:description" content="The Clover WebKit browser-based Linux workspace, powered by WebAssembly and unkernel.">
+<meta property="og:description" content="The Clover WebKit browser-based Linux workspace, powered by WebAssembly.">
 <meta property="og:url" content="https://github.com/woodsstudiosupport/clover-onsitesupports">
-<meta property="og:image" content="https://github.com/woodsstudiosupport/clover-onsitesupports/raw/main/web/public/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Clover WebKit by Woods Studio: a Linux workspace in the browser.">
 <meta name="twitter:card" content="summary_large_image">
 <!-- For agents: this site's llms.txt (public/llms.txt), which points to the docs. -->
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
@@ -124,7 +120,7 @@
 		// The desktop theme (src/themes/index.ts): ?desktop=, else the preference, else its DEFAULT_THEME.
 		const ua = navigator.userAgent;
 		const d = new URLSearchParams(location.search).get("desktop") || localStorage.getItem("kw.desktop-theme")
-			|| (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "clover" : /Android/.test(ua) ? "clover" : "clover");
+			|| (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? "unkernel" : /Android/.test(ua) ? "unkernel" : "unkernel");
 		if (/^[a-z0-9-]+$/.test(d)) root.setAttribute("data-desktop", d);
 		const t = localStorage.getItem("kw.termtheme");
 		root.setAttribute("data-term-theme", t === "light" || t === "dark" ? t : theme);
@@ -196,7 +192,7 @@
 </script>
 <link rel="icon" type="image/svg+xml" href="/clover-mark.svg">
 <!-- The home screen icon (iOS takes no SVG here): assets/logo.svg full bleed, inside its border, at 6x. -->
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/clover-mark.svg">
 <!-- Installable as an app (public/manifest.webmanifest). -->
 <link rel="manifest" href="/manifest.webmanifest">
 </head>
