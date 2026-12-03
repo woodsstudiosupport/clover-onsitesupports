@@ -1087,3 +1087,5 @@ button.kc-shift:hover { background: --alpha(var(--color-ink) / 20%); }
 .clover-reduce-motion .clover-tools *, .clover-reduce-motion .clover-welcome * { animation:none!important; transition:none!important; }
 .kb .clover-tools { display:none; }
 @media(max-width:600px){.clover-tools{bottom:72px;right:8px}.clover-tools .clover-live{max-width:160px}}
+
+.clover-native{height:100%;overflow:auto;padding:20px;display:flex;flex-direction:column;gap:12px;color:var(--color-fg,#eee)}.clover-native input,.clover-native select,.clover-native button{border:1px solid #8886;border-radius:10px;padding:9px;background:var(--color-bg,#171224);color:inherit}.clover-native button:disabled{opacity:.45}.clover-native header{display:grid;gap:5px}.aikumi-chat{flex:1;overflow:auto;min-height:100px;display:flex;flex-direction:column;gap:12px}.aikumi-chat>div{background:#8882;padding:12px;border-radius:14px;max-width:90%;white-space:pre-wrap;overflow-wrap:anywhere}.aikumi-chat>div[data-role=user]{align-self:flex-end;background:#8064bc44}.aikumi form{display:flex;gap:8px}.aikumi form input{flex:1;min-width:0}

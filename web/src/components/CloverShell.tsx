@@ -4,6 +4,8 @@ import { CLOVER } from "../brand.ts";
 import { useInstalls, showInstaller } from "../installer.ts";
 import { openSection } from "../sysapps.ts";
 import { wm, useWm } from "../wm.ts";
+import { Aikumi } from "./Aikumi.tsx";
+import { CloverUtilities } from "./CloverUtilities.tsx";
 import { Mark } from "./icons.tsx";
 type Panel = "Index" | "Orbit" | "Notes" | "Health" | "Shelf" | "Files" | "Access";
 type Notice = {title:string; detail:string; time:number};
@@ -29,7 +31,7 @@ export function CloverShell(){
  useEffect(()=>{document.documentElement.classList.toggle("clover-reduce-motion",motion);save("clover.access.motion",motion)},[motion]);
  useEffect(()=>{if(!file){setPreview("");return}let current=true;setPreview("");if(file.type.startsWith("text/")||/\.(txt|md|json|csv|log|js|ts|html|css)$/i.test(file.name))void file.slice(0,65536).text().then(t=>{if(current)setPreview(t)},()=>{if(current)setPreview("Unable to read file")});return()=>{current=false}},[file]);
  const open=(p:Panel)=>{setQuery("");setPanel(p)};
- const actions=[...(["Orbit","Notes","Health","Shelf","Files","Access"] as Panel[]).map(p=>({title:p,detail:"Clover system application",run:()=>open(p)})),{title:"Preferences",detail:"Desktop and machine settings",run:()=>{setPanel(null);openSection("desktop")}},{title:"System",detail:"Runtime diagnostics",run:()=>{setPanel(null);openSection("status")}},...windows.map(w=>({title:w.meta.title,detail:"Open window",run:()=>{setPanel(null);wm.focus(w.id)}}))];
+ const actions=[{title:"Aikumi",detail:"Experimental assistant",run:()=>{setPanel(null);wm.open({id:"clover-aikumi",meta:{id:"clover-aikumi",title:"Aikumi",glyph:Mark},content:<Aikumi/>,w:620,h:580,minW:300,minH:320})}},...(["Calculator","Clock","Calendar","Gadgets","Files Library","Snap","Keys","Beacon","Migration"] as const).map(name=>({title:name,detail:"Clover workspace utility",run:()=>{setPanel(null);wm.open({id:"clover-"+name,meta:{id:"clover-"+name,title:name,glyph:Mark},content:<CloverUtilities name={name}/>,w:560,h:460,minW:300,minH:280})}})),...(["Orbit","Notes","Health","Shelf","Files","Access"] as Panel[]).map(p=>({title:p,detail:"Clover system application",run:()=>open(p)})),{title:"Preferences",detail:"Desktop and machine settings",run:()=>{setPanel(null);openSection("desktop")}},{title:"System",detail:"Runtime diagnostics",run:()=>{setPanel(null);openSection("status")}},...windows.map(w=>({title:w.meta.title,detail:"Open window",run:()=>{setPanel(null);wm.focus(w.id)}}))];
  const search=(a:typeof actions[number])=>{const q=query.trim();if(q){const next=[q,...history.filter(h=>h!==q)].slice(0,12);setHistory(next);save("clover.echo.v1",next)}a.run()};
  return <>
  <aside className="clover-tools" aria-label="Clover workspace tools"><button onClick={()=>open("Index")} title="Index (Ctrl+Shift+Space)"><Mark size={19}/> Index</button><button onClick={()=>open("Shelf")}>Shelf{notices.length>0?" · "+notices.length:""}</button>{active.map(i=>i&&<button key={i.id} onClick={()=>showInstaller(i.id)} className="clover-live"><span>{i.title} · {i.step}</span><progress max={1} value={i.progress??undefined}/></button>)}</aside>
