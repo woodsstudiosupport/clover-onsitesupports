@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Copyright (C) 2026 Pooya Parsa <pooya@pi0.io>
-// The unkernel mark: a prompt on a black tile (also the favicon, index.html).
+// Clover WebKit product mark (also the favicon).
 // And the chrome's stroke icons (the Dock, the top bar, the window title bars,
 // the apps' toolbars): 24-unit paths drawn in currentColor at any size;
 // MetaIcon, a window's or a Dock tile's icon (apps/types.ts AppMeta.glyph,

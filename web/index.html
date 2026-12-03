@@ -51,7 +51,7 @@
 :root[data-wp-hint][data-wallpaper="light"] .kw-splash { color: rgb(0 0 0 / 60%); }
 .kw-splash-ring { animation: kw-splash-turn .9s linear infinite; }
 .kw-splash-track { stroke: currentColor; opacity: .25; }
-.kw-splash-arc { stroke: currentColor; stroke-dasharray: 28px 100px; }
+.kw-splash-arc { stroke: #a58be8; stroke-dasharray: 28px 100px; }
 @keyframes kw-splash-turn { to { transform: rotate(360deg); } }
 .kw-splash-msg { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .kw-splash[data-error] .kw-splash-ring { animation: none; }
@@ -204,10 +204,10 @@
 <div id="root">
 	<div id="app" data-static data-state="checking" inert>
 		<div id="tb-boot" role="status" aria-live="polite" class="kw-splash">
-			<svg class="kw-splash-ring" width="22" height="22" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke-width="1.75" class="kw-splash-track" /><circle cx="8" cy="8" r="6" stroke-width="1.75" pathLength="100" stroke-linecap="round" class="kw-splash-arc" /></svg>
-			<img src="/clover-mark.svg" width="64" height="64" alt="" style="grid-row:1">
+			<svg class="kw-splash-ring" width="30" height="30" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke-width="1.75" class="kw-splash-track" /><circle cx="8" cy="8" r="6" stroke-width="1.75" pathLength="100" stroke-linecap="round" class="kw-splash-arc" /></svg>
+			<img src="/clover-mark.svg" width="64" height="64" alt="" style="grid-row:1;filter:drop-shadow(0 8px 22px #9b87ff44)">
 			<strong style="font-size:22px;color:var(--color-fg,#ededed)">Clover WebKit</strong>
-			<span>Woods Studio · E3</span>
+			<span>WOODS STUDIO · EXPERIENCE 3</span>
 			<span id="tb-boot-title" hidden></span>
 			<span id="tb-boot-msg" class="kw-splash-msg">Starting</span>
 		</div>

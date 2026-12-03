@@ -1096,3 +1096,11 @@ button.kc-shift:hover { background: --alpha(var(--color-ink) / 20%); }
 :root[data-desktop-theme="unkernel"] { --clover-brand-accent: #a58be8; }
 #tb-cc { border: 1px solid color-mix(in srgb, #a58be8 24%, transparent); }
 #about > p:first-child { font-size: 17px; letter-spacing: -.025em; }
+
+/* E3 desktop chrome: visual only; no window geometry or runtime changes. */
+:root[data-desktop-theme="unkernel"] .wallpaper > .wp-default {background:radial-gradient(ellipse at 20% 12%,#38265b 0%,transparent 55%),radial-gradient(ellipse at 88% 85%,#12433e 0%,transparent 52%),linear-gradient(145deg,#171327,#080a12 70%);}
+:root[data-desktop-theme="unkernel"] .dock-pill {border-radius:24px;box-shadow:0 12px 36px #0005;}
+:root[data-desktop-theme="unkernel"] .dock-face {border-radius:13px;}
+:root[data-desktop-theme="unkernel"] .popover {border-radius:16px;box-shadow:0 12px 40px #0004;}
+:root[data-desktop-theme="unkernel"] .toast {border-radius:14px;}
+:root[data-desktop-theme="unkernel"] #topbar {font-family:var(--font-sans,system-ui,sans-serif);}
