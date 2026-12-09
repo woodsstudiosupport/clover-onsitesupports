@@ -39,7 +39,7 @@ export function AboutInfo() {
 	const distro = useStore((s) => s.distro);
 	return (
 		<div id="about" className="leading-relaxed select-text">
-			<p className="text-muted"><b className="font-semibold text-fg">Clover WebKit</b> by Woods Studio: an E3-branded WebAssembly Linux workspace running unmodified aarch64 user space in your browser tab.</p>
+			<p className="text-muted"><b className="font-semibold text-fg">Clover WebKit</b> by Woods Studio: a Materials Branded WebAssembly Linux workspace running unmodified aarch64 user space in your browser tab.</p>
 			<dl className="mt-4 grid grid-cols-[8ch_1fr] gap-x-4 gap-y-1 tabular-nums">
 				<Row k="source"><A href={REPO}>Woods Studio / Clover WebKit</A></Row>
 				<Row k="kernel">Linux {B.linux || "?"}{B.kernel && <span className="text-faint">, {B.kernel === "local" ? "local build" : <A href={`${REPO}/releases/tag/${B.kernel}`}>{B.kernel}</A>}</span>}</Row>
